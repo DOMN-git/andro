@@ -1,0 +1,10 @@
+/target/
+*.rs.bak
+.android/
+.andro/
+*.iml
+.gradle/
+build/
+local.properties
+*.log
+.nosync/

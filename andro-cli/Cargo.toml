@@ -1,0 +1,18 @@
+[package]
+name = "andro-cli"
+version = "0.1.0"
+edition = "2021"
+description = "CLI interface for andro"
+
+[dependencies]
+clap = { workspace = true, features = ["derive", "env"] }
+tokio = { workspace = true, features = ["full"] }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+andro-core = { path = "../andro-core" }
+glob = { workspace = true }
+regex = { workspace = true }

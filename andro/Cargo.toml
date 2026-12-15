@@ -1,0 +1,22 @@
+[package]
+name = "andro"
+version = "0.1.0"
+edition = "2021"
+description = "Offline-first Android build & deploy tool"
+
+[[bin]]
+name = "andro"
+path = "src/main.rs"
+
+[dependencies]
+clap = { workspace = true, features = ["derive", "env"] }
+tokio = { workspace = true, features = ["full"] }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+andro-core = { path = "../andro-core" }
+andro-cli = { path = "../andro-cli" }
+andro-tui = { path = "../andro-tui" }

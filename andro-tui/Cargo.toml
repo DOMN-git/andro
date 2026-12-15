@@ -1,0 +1,21 @@
+[package]
+name = "andro-tui"
+version = "0.1.0"
+edition = "2021"
+description = "TUI interface for andro"
+
+[dependencies]
+ratatui = { workspace = true }
+crossterm = { workspace = true }
+tui-textarea = { workspace = true }
+tui-logger = { workspace = true }
+tokio = { workspace = true, features = ["full"] }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+chrono = { workspace = true }
+regex = { workspace = true }
+andro-core = { path = "../andro-core" }
